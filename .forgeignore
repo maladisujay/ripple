@@ -1,0 +1,9 @@
+dev/
+shots/
+ui/
+.git/
+*.md
+src/*.test.js
+preview.png
+
+Rehearse.html

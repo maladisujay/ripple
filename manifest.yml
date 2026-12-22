@@ -1,0 +1,28 @@
+app:
+  id: ari:cloud:ecosystem::app/5a331f4e-4caa-4762-bc42-1533ea859c36
+  runtime:
+    name: nodejs24.x
+modules:
+  jira:issuePanel:
+    - key: ticket-panel
+      resource: main
+      resolver:
+        function: resolver
+      title: Ripple
+      icon: resource:main;ripple.svg
+  jira:globalPage:
+    - key: main-page
+      resource: main
+      resolver:
+        function: resolver
+      title: Ripple
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: static/main
+permissions:
+  scopes:
+    - read:jira-work
+    - storage:app
